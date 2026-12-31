@@ -1,0 +1,16 @@
+tests/test_speculative_soft_ce.py
+  h_0bb404dafc1350 310-333
+unsloth_zoo/speculative/soft_ce.py
+  h_0bb404dafc1350 49-89,92,104-107,120-125,141-153,159-175,179,186-187,211,216,220,222,228-230,236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "8a56731a0c76dad17ed485ca1acefdfefa687812",
+  "prompts": {},
+  "humans": {
+    "h_0bb404dafc1350": {
+      "author": "wangyeda.3"
+    }
+  }
+}
